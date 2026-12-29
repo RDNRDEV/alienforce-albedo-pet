@@ -1,0 +1,64 @@
+{
+  "format": "antigem-pet-index",
+  "format_version": 1,
+  "repository": "RDNRDEV/alienforce-albedo-pet",
+  "name": "Alien Force Albedo Edition Pet",
+  "description": "Unofficial fan-made Ben 10: Alien Force Albedo Edition pet using the official recalibrated Omnitrix watch and official artwork for all 10 forms Albedo uses in Alien Force.",
+  "pets": [
+    {
+      "id": "albedoalienforce",
+      "name": "Alien Force Albedo Edition",
+      "version": "1.0.0",
+      "description": "Albedo's on-screen Alien Force forms as a smooth picture pet. The recalibrated Omnitrix watch (Albedo's replica looked identical) plus official artwork for all 10 forms Albedo uses in Ben 10: Alien Force — tap to transform.",
+      "authors": [
+        {
+          "name": "RDNRDEV",
+          "github": "RDNRDEV"
+        }
+      ],
+      "license": "Fan use only — Ben 10 © Cartoon Network",
+      "tags": [
+        "ben10",
+        "alien-force",
+        "albedo",
+        "omnitrix",
+        "cartoon",
+        "watch",
+        "aliens",
+        "transformation",
+        "fan-art"
+      ],
+      "emoji": "⌚",
+      "source": "https://github.com/RDNRDEV/alienforce-albedo-pet/tree/main/pets/albedoalienforce",
+      "min_app": "",
+      "pixel_art": false,
+      "animations": 36,
+      "frames": 185,
+      "states": [
+        "idle",
+        "thinking",
+        "working",
+        "juggling",
+        "sweeping",
+        "notification",
+        "attention",
+        "error",
+        "sleeping",
+        "waking"
+      ],
+      "reactions": [
+        "tapLeft",
+        "tapRight",
+        "tickle",
+        "annoyed",
+        "drag"
+      ],
+      "preview": "pets/albedoalienforce/preview.png",
+      "preview_sha256": "466d92e1a1a907014a2a9f0df713d5d684d050513eae0e5bda532f60e64e92e5",
+      "zip": "dist/albedoalienforce.zip",
+      "size": 3978019,
+      "sha256": "27a25f0f35d63c691b423bd03a1689520d38bbd51bb2f98f7a6a72fe3996dcc0",
+      "updated": "2026-12-29T18:55:00+05:30"
+    }
+  ]
+}

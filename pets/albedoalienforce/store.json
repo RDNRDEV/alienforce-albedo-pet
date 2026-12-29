@@ -1,0 +1,26 @@
+{
+  "id": "albedoalienforce",
+  "name": "Alien Force Albedo Edition",
+  "version": "1.0.0",
+  "description": "Albedo's on-screen Alien Force forms as a smooth picture pet. The recalibrated Omnitrix watch (Albedo's replica looked identical) plus official artwork for all 10 forms Albedo uses in Ben 10: Alien Force — tap to transform.",
+  "authors": [
+    {
+      "name": "RDNRDEV",
+      "github": "RDNRDEV"
+    }
+  ],
+  "license": "Fan use only — Ben 10 © Cartoon Network",
+  "tags": [
+    "ben10",
+    "alien-force",
+    "albedo",
+    "omnitrix",
+    "cartoon",
+    "watch",
+    "aliens",
+    "transformation",
+    "fan-art"
+  ],
+  "emoji": "⌚",
+  "source": "https://github.com/RDNRDEV/alienforce-albedo-pet"
+}
